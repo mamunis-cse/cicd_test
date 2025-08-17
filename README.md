@@ -104,3 +104,4 @@ Username Key: username
 Password Key: password
 
 This will fetch those keys (username and password) from Vault’s secret/data/docker-user-cred. Now create the pipeline and run it.
+# cicd
